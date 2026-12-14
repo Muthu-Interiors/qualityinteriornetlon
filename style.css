@@ -35,7 +35,7 @@ button { color: inherit; }
 .site-header.is-scrolled { border-color: rgba(40, 48, 42, .08); box-shadow: 0 8px 24px rgba(39, 45, 36, .045); }
 .nav-shell { height: 100%; width: min(calc(100% - 80px), 1370px); margin-inline: auto; display: flex; align-items: center; justify-content: space-between; }
 .brand { display: inline-flex; align-items: center; gap: 11px; flex: 0 0 auto; }
-.brand-mark { display: grid; width: 46px; height: 46px; flex: 0 0 auto; place-items: center; overflow: hidden; }
+.brand-mark { display: grid; width: 52px; height: 52px; flex: 0 0 auto; place-items: center; overflow: hidden; }
 .brand-mark img { width: 100%; height: 100%; object-fit: contain; }
 .brand-copy { display: grid; line-height: 1.2; gap: 4px; }
 .brand-copy strong { font-size: 11px; letter-spacing: .16em; font-weight: 700; }
@@ -263,7 +263,7 @@ a.social-placeholder:hover { border-color: var(--olive); background: #e6e2d8; co
   .section-wrap { width: calc(100% - 40px); }
   .site-header { height: 72px; backdrop-filter: none; -webkit-backdrop-filter: none; }
   .nav-shell { width: calc(100% - 38px); }
-  .brand-mark { width: 40px; height: 40px; }
+  .brand-mark { width: 44px; height: 44px; }
   .brand-copy strong { font-size: 10px; }
   .brand-copy small { font-size: 12px; }
   .menu-toggle { position: relative; z-index: 3; display: flex; width: 43px; height: 43px; flex-direction: column; align-items: center; justify-content: center; gap: 6px; border: 1px solid var(--line); border-radius: 50%; background: transparent; cursor: pointer; }
