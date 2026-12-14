@@ -36,7 +36,7 @@ button { color: inherit; }
 .nav-shell { height: 100%; width: min(calc(100% - 80px), 1370px); margin-inline: auto; display: flex; align-items: center; justify-content: space-between; }
 .brand { display: inline-flex; align-items: center; gap: 11px; flex: 0 0 auto; }
 .brand-mark { display: grid; width: 46px; height: 46px; flex: 0 0 auto; place-items: center; overflow: hidden; }
-.brand-mark img { width: 100%; height: 100%; object-fit: contain; mix-blend-mode: multiply; }
+.brand-mark img { width: 100%; height: 100%; object-fit: contain; }
 .brand-copy { display: grid; line-height: 1.2; gap: 4px; }
 .brand-copy strong { font-size: 11px; letter-spacing: .16em; font-weight: 700; }
 .brand-copy small { color: var(--muted); font-family: var(--serif); font-size: 13px; font-style: italic; }
