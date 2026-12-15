@@ -218,10 +218,14 @@ h1 em, h2 em { color: var(--olive); font-weight: 400; }
 .footer-nav a:hover, .back-top:hover { color: var(--rust); }
 .footer-social { display: grid; gap: 8px; }
 .social-heading { color: #72766b; font-size: 9px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
-.social-links { display: flex; flex-wrap: wrap; gap: 6px; }
-.social-placeholder { display: inline-flex; align-items: center; padding: 5px 9px; border: 1px solid rgba(40,48,42,.14); border-radius: 20px; color: #62675e; font-size: 9px; }
-a.social-placeholder { transition: border-color .2s, background .2s, color .2s; }
-a.social-placeholder:hover { border-color: var(--olive); background: #e6e2d8; color: var(--olive-deep); }
+.social-links { display: flex; flex-wrap: wrap; gap: 7px; }
+.social-link { display: inline-flex; align-items: center; gap: 6px; padding: 6px 9px; border: 1px solid rgba(40,48,42,.14); border-radius: 22px; background: rgba(255,255,255,.3); color: #555b51; font-size: 9px; font-weight: 600; transition: border-color .2s, background .2s, color .2s, transform .2s, box-shadow .2s; }
+.social-link img { display: block; width: 18px; height: 18px; flex: 0 0 18px; }
+.social-link:hover { transform: translateY(-2px); box-shadow: 0 5px 14px rgba(32,42,34,.1); }
+.social-link--instagram:hover { border-color: rgba(193,53,132,.38); background: #f8eaf1; color: #a32d70; }
+.social-link--whatsapp:hover { border-color: rgba(37,211,102,.48); background: #e7f7ed; color: #167a42; }
+.social-link--facebook:hover { border-color: rgba(24,119,242,.38); background: #eaf2ff; color: #185eb5; }
+.social-link:focus-visible { outline: 2px solid var(--olive-deep); outline-offset: 3px; }
 .back-top { display: grid; width: 44px; height: 44px; place-items: center; border: 1px solid var(--rust); border-radius: 50%; color: var(--rust); transition: background .2s, color .2s, transform .2s; }
 .back-top span { font-size: 21px; line-height: 1; transition: transform .2s; }
 .back-top:hover { background: var(--rust); color: #fffaf1; transform: translateY(-2px); }
